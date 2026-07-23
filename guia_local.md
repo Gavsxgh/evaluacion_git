@@ -24,8 +24,10 @@ carpetas y archivos.
 - touch "Nombre del archivo.(md/py/txt/etc)  
 
 # Evidencia del uso de comandos  
-![Ev #1](./imagenes/Ev.1)
-
+![Evidencia Guia Local](./imagenes/Ev.1.png)
+![Evidencia.py](./imagenes/Ev.2.png)
+![Evidencia.py](./imagenes/Ev.3.png)
+![Evidencia.py](./imagenes/Ev.4.png)
 
 
 
