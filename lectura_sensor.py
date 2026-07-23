@@ -12,5 +12,6 @@ for i in range(5):
     temp = leer_sensor()  
     print(f"Muestra [{i+1}/5]: {temp} °C")
     time.sleep(1)  
-    print("Muestreo finalizado con exito:")
+    print("Muestreo finalizado con exito:")  
+
 
